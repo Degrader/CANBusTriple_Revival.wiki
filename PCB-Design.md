@@ -8,4 +8,6 @@
 
 Cheezy rendering from the Eagle project
 
-<img width="1024" height="510" alt="CANBusTriple_f" src="https://github.com/user-attachments/assets/3ae997c5-4ff6-4128-8c69-960c208550d0" />
+<img src="https://github.com/user-attachments/assets/3ae997c5-4ff6-4128-8c69-960c208550d0"
+     style="max-width: 100%; height: auto;" />
+
