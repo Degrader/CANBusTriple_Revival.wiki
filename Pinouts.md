@@ -3,4 +3,4 @@
 
 # Extension Header
 
-<img width="500" height="953" alt="ExtensionHeader" src="https://github.com/user-attachments/assets/3d7075a0-57a5-401a-965c-8ebb4fbdc0ed" />
+<img width="726" height="1386" alt="ExtensionHeader" src="https://github.com/user-attachments/assets/3d7075a0-57a5-401a-965c-8ebb4fbdc0ed" />
