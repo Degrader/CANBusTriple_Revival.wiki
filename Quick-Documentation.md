@@ -1,4 +1,4 @@
-<img width="500" height="500" alt="Pins" src="https://github.com/user-attachments/assets/670b2abf-a602-4298-a371-f51ff4d750cf" />
+<img width="500" height="281" alt="Pins" src="https://github.com/user-attachments/assets/122d65ec-8964-4717-87cf-33b6e5ef3488" />
 
 | Pin | Function  | Notes      |
 | --- | --------- | ---------- |
