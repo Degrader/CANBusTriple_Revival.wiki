@@ -2,7 +2,7 @@
 
 If you're connecting the CANBus Triple to an active CAN bus, you generally don't need to enable termination — the bus is almost certainly already terminated at each end.
 
-If you're using the CANBus Triple to **MITM (man-in-the-middle)** a bus, you **will** need to enable termination. Cutting the bus to splice in the CBT leaves only one resistor on each side of the cut, so termination must be added back in to keep the bus properly terminated.
+If you're using the CANBus Triple to **MITM (man-in-the-middle)** a bus, you **will** need to enable termination. Cutting the bus to splice in the CBT leaves only one resistor on each side of the cut, so termination resistors must be enabled on the CBT to restore proper bus termination.
 
 ### Testing for Proper Termination
 
